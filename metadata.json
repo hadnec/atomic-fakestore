@@ -1,0 +1,5 @@
+{
+  "name": "Atomic FakeStore",
+  "description": "A robust e-commerce application using FakeStoreAPI, Redux Toolkit, and Atomic Design principles with Tailwind CSS.",
+  "requestFramePermissions": []
+}
